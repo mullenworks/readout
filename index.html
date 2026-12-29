@@ -205,25 +205,10 @@
     <!-- Hero Section -->
     <section id="early-access" aria-labelledby="hero-heading" class="relative w-full overflow-hidden bg-white pt-8 sm:pt-14 pb-16 sm:pb-20 scroll-mt-24">
       <div class="mx-auto max-w-[1040px] px-5 sm:px-8 text-center">
-        <!-- Compact small-screen hero doodle row (repositioned, fewer items) -->
-        <div class="mb-5 flex lg:hidden items-center justify-center gap-6" aria-hidden="true">
-          <div class="h-[68px] w-[124px] flex items-center justify-center" data-svg-slot="mobile-hero-top-left">
-            <svg viewBox="0 0 165 86" class="h-full w-auto text-ink" fill="none">
-              <path d="M34 52c-12 0-20-8-20-18s9-17 20-17c3-9 13-14 24-12 8-6 23-5 30 3 10-1 19 6 19 16 8 3 11 14 4 21-6 7-17 7-25 4-6 6-18 7-26 3-7 5-19 5-26 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="118" cy="60" r="4" stroke="currentColor" stroke-width="1.6"/>
-              <circle cx="130" cy="70" r="2.5" stroke="currentColor" stroke-width="1.5"/>
-            </svg>
-          </div>
-          <div class="h-[68px] w-[112px] flex items-center justify-center" data-svg-slot="mobile-hero-top-right">
-            <svg viewBox="0 0 180 175" class="h-full w-auto text-ink" fill="none">
-              <g transform="translate(86, 12) rotate(5)">
-                <rect x="0" y="0" width="38" height="36" rx="2" fill="#ffffff" stroke="currentColor" stroke-width="1.8"></rect>
-                <path d="M14 -4 L24 -4" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
-                <path d="M10 13 L28 13 M11 20 L24 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
-              </g>
-              <path d="M90 36 C68 42, 62 56, 76 62 C88 67, 74 82, 54 78" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
-            </svg>
-          </div>
+        <!-- Mobile / smaller screen hero SVGs (side by side, no spacing) -->
+        <div class="mb-5 flex lg:hidden items-center justify-center gap-0" aria-hidden="true">
+          <img src="assets/top-left.svg" alt="" class="h-[84px] w-auto object-contain">
+          <img src="assets/bottom-right.svg" alt="" class="h-[84px] w-auto object-contain">
         </div>
 
         <h1 id="hero-heading" class="mx-auto max-w-[760px] font-serif font-normal text-[clamp(30px,5vw,56px)] tracking-[-0.02em] leading-[1.1] text-ink">
@@ -250,54 +235,12 @@
           </p>
         </div>
 
-        <!-- Hero App Stage + Surrounding Doodles -->
+        <!-- Hero App Stage + Surrounding Large-Screen SVGs -->
         <div class="relative mx-auto mt-10 sm:mt-12 max-w-[960px] pb-4">
-          <div class="pointer-events-none hidden lg:flex items-center justify-center absolute -left-4 -top-14 w-[165px] h-[86px] opacity-90" aria-hidden="true" data-svg-slot="hero-thought-bubble">
-            <svg viewBox="0 0 165 86" class="w-full h-full text-ink" fill="none">
-              <path d="M34 52c-12 0-20-8-20-18s9-17 20-17c3-9 13-14 24-12 8-6 23-5 30 3 10-1 19 6 19 16 8 3 11 14 4 21-6 7-17 7-25 4-6 6-18 7-26 3-7 5-19 5-26 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="118" cy="60" r="4" stroke="currentColor" stroke-width="1.6"/>
-              <circle cx="130" cy="70" r="2.5" stroke="currentColor" stroke-width="1.5"/>
-            </svg>
-          </div>
-
-          <svg class="pointer-events-none hidden lg:block absolute left-10 top-24 h-7 w-7 text-ink" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-            <path d="M16 4 L17.8 13.2 L27 15 L17.8 16.8 L16 26 L14.2 16.8 L5 15 L14.2 13.2 Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
-          </svg>
-
-          <div class="pointer-events-none hidden lg:flex items-center justify-center absolute -left-4 -bottom-4 w-[112px] h-[156px] opacity-95" aria-hidden="true" data-svg-slot="hero-magnifying-person">
-            <svg viewBox="0 0 112 156" class="w-full h-full text-ink" fill="none">
-              <circle cx="52" cy="36" r="14" stroke="currentColor" stroke-width="1.8"/>
-              <path d="M30 92c2-22 10-34 22-34s20 12 22 34" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-              <circle cx="78" cy="74" r="15" stroke="currentColor" stroke-width="1.8" fill="#ffffff"/>
-              <path d="M89 85l14 14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-            </svg>
-          </div>
-
-          <svg class="pointer-events-none hidden lg:block absolute -right-2 -top-10 w-[170px] h-auto text-ink" viewBox="0 0 180 175" fill="none" aria-hidden="true">
-            <g transform="translate(86, 12) rotate(5)">
-              <rect x="0" y="0" width="38" height="36" rx="2" fill="#ffffff" stroke="currentColor" stroke-width="1.8"></rect>
-              <path d="M14 -4 L24 -4" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
-              <path d="M10 13 L28 13 M11 20 L24 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
-            </g>
-            <path d="M90 36 C68 42, 62 56, 76 62 C88 67, 74 82, 54 78 C36 74, 24 88, 12 96" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
-            <g transform="translate(96, 86) rotate(-7)">
-              <rect x="0" y="0" width="36" height="34" rx="2" fill="#ffffff" stroke="currentColor" stroke-width="1.8"></rect>
-              <path d="M13 -3 L23 -3" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
-              <path d="M9 12 L26 12 M10 19 L22 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
-            </g>
-            <path d="M96 105 C80 105, 76 122, 58 118" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
-          </svg>
-
-          <svg class="pointer-events-none hidden lg:block absolute right-0 bottom-0 w-[135px] h-auto text-ink" viewBox="0 0 150 130" fill="none" aria-hidden="true">
-            <path d="M10 24 C32 32, 42 54, 62 58" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
-            <path d="M56 52 L63 59 L54 63" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
-            <g transform="translate(68, 52) rotate(-10)">
-              <path d="M12 16 V10 C12 4, 24 4, 24 10 V16" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
-              <rect x="6" y="16" width="24" height="20" rx="4" fill="#ffffff" stroke="currentColor" stroke-width="2"></rect>
-              <circle cx="18" cy="25" r="2" fill="currentColor"></circle>
-            </g>
-            <path d="M116 42 L117.5 47 L122 48.5 L117.5 50 L116 55 L114.5 50 L110 48.5 L114.5 47 Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"></path>
-          </svg>
+          <img src="assets/top-left.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -left-8 -top-16 w-[155px] h-auto object-contain opacity-95">
+          <img src="assets/bottom-left.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -left-6 -bottom-6 w-[135px] h-auto object-contain opacity-95">
+          <img src="assets/top-right.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -right-8 -top-14 w-[165px] h-auto object-contain opacity-95">
+          <img src="assets/bottom-right.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -right-4 -bottom-4 w-[125px] h-auto object-contain opacity-95">
 
           <!-- Centerpiece App Mock (Studio Edit View) -->
           <div class="relative z-10 mx-auto max-w-[700px] overflow-hidden rounded-2xl border border-hairline bg-warmPaper font-toolkitSans text-left text-ink shadow-[0_24px_60px_-22px_rgba(28,25,23,0.16)]" aria-label="Research Readout desktop app preview showing a slide editor and locked participant quote">
@@ -411,18 +354,6 @@
               </aside>
             </div>
           </div>
-
-          <!-- Compact small-screen bottom hero doodle -->
-          <div class="mt-5 flex lg:hidden items-center justify-center" aria-hidden="true">
-            <div class="h-[88px] w-[72px] flex items-center justify-center" data-svg-slot="mobile-hero-bottom-left">
-              <svg viewBox="0 0 112 156" class="h-full w-auto text-ink" fill="none">
-                <circle cx="52" cy="36" r="14" stroke="currentColor" stroke-width="1.8"/>
-                <path d="M30 92c2-22 10-34 22-34s20 12 22 34" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                <circle cx="78" cy="74" r="15" stroke="currentColor" stroke-width="1.8" fill="#ffffff"/>
-                <path d="M89 85l14 14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-              </svg>
-            </div>
-          </div>
         </div>
       </div>
     </section>
@@ -430,14 +361,9 @@
     <!-- Dark Section 1: How to use Research Readout -->
     <section id="how-it-works" aria-labelledby="how-heading" class="w-full bg-darkBand py-14 sm:py-20 text-[#f7f5f0] scroll-mt-20">
       <div class="mx-auto max-w-[940px] px-5 sm:px-8">
-        <!-- Small-screen centered doodle above section -->
-        <div class="mb-4 flex md:hidden items-center justify-center text-[#f7f5f0] opacity-90" aria-hidden="true">
-          <div class="h-[64px] w-[150px] flex items-center justify-center" data-svg-slot="mobile-how-doodle">
-            <svg viewBox="0 0 230 86" class="h-full w-auto" fill="none">
-              <path d="M8 58 C38 22, 62 72, 92 42 C112 20, 128 64, 152 36 C170 16, 194 46, 222 30" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-              <path d="M214 25 L223 30 L216 39" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
+        <!-- Small-screen centered gear SVG above section -->
+        <div class="mb-4 flex md:hidden items-center justify-center" aria-hidden="true">
+          <img src="assets/gear.svg" alt="" class="h-[110px] w-auto object-contain opacity-95">
         </div>
 
         <div class="flex items-start justify-between gap-6">
@@ -452,11 +378,8 @@
               Built for researchers and product teams who need a sharp readout without days of slide assembly. Switch steps below to preview each&nbsp;view.
             </p>
           </div>
-          <div class="hidden md:flex mt-3 h-[86px] w-[230px] shrink-0 items-center justify-end text-[#f7f5f0] opacity-90" aria-hidden="true" data-svg-slot="how-tangled-line">
-            <svg viewBox="0 0 230 86" class="h-full w-auto" fill="none">
-              <path d="M8 58 C38 22, 62 72, 92 42 C112 20, 128 64, 152 36 C170 16, 194 46, 222 30" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-              <path d="M214 25 L223 30 L216 39" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+          <div class="hidden md:flex shrink-0 items-center justify-end" aria-hidden="true">
+            <img src="assets/gear.svg" alt="" class="h-[140px] w-auto object-contain opacity-95">
           </div>
         </div>
 
@@ -721,12 +644,8 @@
 
         <div class="mt-8 sm:mt-10 grid grid-cols-2 md:grid-cols-4 gap-x-5 gap-y-8 sm:gap-8">
           <div>
-            <div class="h-[68px] sm:h-[86px] w-[105px] sm:w-[125px] flex items-center justify-start text-ink" aria-hidden="true" data-svg-slot="portrait-executives">
-              <svg viewBox="0 0 125 86" class="h-full w-auto" fill="none">
-                <circle cx="52" cy="29" r="14" stroke="currentColor" stroke-width="1.8"/>
-                <path d="M24 78c3-18 14-29 28-29s25 11 28 29" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                <path d="M47 49l5 12 5-12" stroke="#3d281f" stroke-width="1.7" stroke-linejoin="round"/>
-              </svg>
+            <div class="h-[72px] sm:h-[88px] w-[105px] sm:w-[125px] flex items-center justify-start" aria-hidden="true">
+              <img src="assets/portrait-executives.svg" alt="" class="h-full w-auto object-contain">
             </div>
             <h3 class="mt-3 sm:mt-4 text-[15px] sm:text-[16px] font-semibold text-ink">Executives &amp; leads</h3>
             <ul class="audience-list mt-1.5 sm:mt-2 space-y-1 text-[13px] sm:text-[14px] text-muted">
@@ -737,14 +656,8 @@
           </div>
 
           <div>
-            <div class="h-[68px] sm:h-[86px] w-[105px] sm:w-[125px] flex items-center justify-start text-ink" aria-hidden="true" data-svg-slot="portrait-engineers">
-              <svg viewBox="0 0 125 86" class="h-full w-auto" fill="none">
-                <circle cx="52" cy="29" r="14" stroke="currentColor" stroke-width="1.8"/>
-                <rect x="41" y="25" width="9" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-                <rect x="54" y="25" width="9" height="7" rx="1.5" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M50 28h4" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M24 78c3-18 14-29 28-29s25 11 28 29" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-              </svg>
+            <div class="h-[72px] sm:h-[88px] w-[105px] sm:w-[125px] flex items-center justify-start" aria-hidden="true">
+              <img src="assets/portrait-engineers.svg" alt="" class="h-full w-auto object-contain">
             </div>
             <h3 class="mt-3 sm:mt-4 text-[15px] sm:text-[16px] font-semibold text-ink">Engineers</h3>
             <ul class="audience-list mt-1.5 sm:mt-2 space-y-1 text-[13px] sm:text-[14px] text-muted">
@@ -755,13 +668,8 @@
           </div>
 
           <div>
-            <div class="h-[68px] sm:h-[86px] w-[105px] sm:w-[125px] flex items-center justify-start text-ink" aria-hidden="true" data-svg-slot="portrait-pms">
-              <svg viewBox="0 0 125 86" class="h-full w-auto" fill="none">
-                <circle cx="52" cy="29" r="14" stroke="currentColor" stroke-width="1.8"/>
-                <path d="M24 78c3-18 14-29 28-29s25 11 28 29" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                <circle cx="79" cy="24" r="4" stroke="#3d281f" stroke-width="1.6"/>
-                <path d="M68 27l7-2" stroke="#3d281f" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
+            <div class="h-[72px] sm:h-[88px] w-[105px] sm:w-[125px] flex items-center justify-start" aria-hidden="true">
+              <img src="assets/portrait-pms.svg" alt="" class="h-full w-auto object-contain">
             </div>
             <h3 class="mt-3 sm:mt-4 text-[15px] sm:text-[16px] font-semibold text-ink">PMs</h3>
             <ul class="audience-list mt-1.5 sm:mt-2 space-y-1 text-[13px] sm:text-[14px] text-muted">
@@ -772,12 +680,8 @@
           </div>
 
           <div>
-            <div class="h-[68px] sm:h-[86px] w-[105px] sm:w-[125px] flex items-center justify-start text-ink" aria-hidden="true" data-svg-slot="portrait-designers">
-              <svg viewBox="0 0 125 86" class="h-full w-auto" fill="none">
-                <circle cx="52" cy="29" r="14" stroke="currentColor" stroke-width="1.8"/>
-                <path d="M39 21c5-7 19-7 25 0" stroke="#3d281f" stroke-width="1.7" stroke-linecap="round"/>
-                <path d="M24 78c3-18 14-29 28-29s25 11 28 29" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-              </svg>
+            <div class="h-[72px] sm:h-[88px] w-[105px] sm:w-[125px] flex items-center justify-start" aria-hidden="true">
+              <img src="assets/portrait-designers.svg" alt="" class="h-full w-auto object-contain">
             </div>
             <h3 class="mt-3 sm:mt-4 text-[15px] sm:text-[16px] font-semibold text-ink">Designers</h3>
             <ul class="audience-list mt-1.5 sm:mt-2 space-y-1 text-[13px] sm:text-[14px] text-muted">
@@ -793,18 +697,9 @@
     <!-- Dark Section 3: Why Research Readout -->
     <section id="why-readout" aria-labelledby="why-heading" class="w-full bg-darkBand py-14 sm:py-20 text-[#f7f5f0] scroll-mt-20">
       <div class="mx-auto max-w-[940px] px-5 sm:px-8">
-        <!-- Small-screen centered doodle above section -->
-        <div class="mb-4 flex md:hidden items-center justify-center gap-3 text-[#f7f5f0] opacity-90" aria-hidden="true">
-          <div class="h-[60px] w-[116px] flex items-center justify-center" data-svg-slot="mobile-why-doodle">
-            <svg viewBox="0 0 150 78" class="h-full w-auto" fill="none">
-              <path d="M30 48c-11 0-18-7-18-16s8-15 18-15c3-8 12-12 22-10 7-5 20-4 27 3 9-1 17 5 17 14 7 3 10 12 4 19-5 6-15 6-23 3-5 5-16 6-23 2-7 5-17 5-24 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <svg class="h-8 w-8 text-[#f7f5f0] opacity-85" viewBox="0 0 48 48" fill="none">
-            <path d="M16 20 V14 C16 8, 28 8, 28 14 V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
-            <rect x="10" y="20" width="24" height="19" rx="4" stroke="currentColor" stroke-width="2"></rect>
-            <circle cx="22" cy="29" r="2" fill="currentColor"></circle>
-          </svg>
+        <!-- Small-screen centered SVG above section -->
+        <div class="mb-4 flex md:hidden items-center justify-center" aria-hidden="true">
+          <img src="assets/why-readout.svg" alt="" class="h-[88px] w-auto object-contain opacity-95">
         </div>
 
         <div class="flex items-start justify-between gap-6">
@@ -816,17 +711,8 @@
               Built so stakeholders actually remember what they heard and change what they do&nbsp;next.
             </p>
           </div>
-          <div class="hidden md:flex items-center gap-3 shrink-0" aria-hidden="true">
-            <div class="h-[78px] w-[150px] flex items-center justify-end text-[#f7f5f0] opacity-90" data-svg-slot="why-thought-bubble">
-              <svg viewBox="0 0 150 78" class="h-full w-auto" fill="none">
-                <path d="M30 48c-11 0-18-7-18-16s8-15 18-15c3-8 12-12 22-10 7-5 20-4 27 3 9-1 17 5 17 14 7 3 10 12 4 19-5 6-15 6-23 3-5 5-16 6-23 2-7 5-17 5-24 0z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <svg class="h-10 w-10 text-[#f7f5f0] opacity-85" viewBox="0 0 48 48" fill="none">
-              <path d="M16 20 V14 C16 8, 28 8, 28 14 V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
-              <rect x="10" y="20" width="24" height="19" rx="4" stroke="currentColor" stroke-width="2"></rect>
-              <circle cx="22" cy="29" r="2" fill="currentColor"></circle>
-            </svg>
+          <div class="hidden md:flex items-center justify-end shrink-0" aria-hidden="true">
+            <img src="assets/why-readout.svg" alt="" class="h-[104px] w-auto object-contain opacity-95">
           </div>
         </div>
 
@@ -948,15 +834,8 @@
     <!-- Light Section 4: FAQs -->
     <section id="faq" aria-labelledby="faq-heading" class="relative w-full bg-white py-16 sm:py-20 scroll-mt-20">
       <div class="relative mx-auto max-w-[560px] px-5 sm:px-8">
-        <svg class="pointer-events-none hidden sm:block absolute -right-10 top-1 h-6 w-6 text-ink" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M12 2L13.5 9.5L21 11L13.5 12.5L12 20L10.5 12.5L3 11L10.5 9.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
-        </svg>
-        <svg class="pointer-events-none hidden sm:block absolute -left-14 top-28 h-7 w-7 text-ink" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M12 2L13.5 9.5L21 11L13.5 12.5L12 20L10.5 12.5L3 11L10.5 9.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"></path>
-        </svg>
-        <svg class="pointer-events-none hidden sm:block absolute -right-12 top-36 h-4 w-4 text-ink" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M12 2L13.5 9.5L21 11L13.5 12.5L12 20L10.5 12.5L3 11L10.5 9.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
-        </svg>
+        <img src="assets/sparkle-1.svg" alt="" aria-hidden="true" class="pointer-events-none hidden sm:block absolute -right-10 top-1 h-7 w-auto object-contain">
+        <img src="assets/sparkle-2.svg" alt="" aria-hidden="true" class="pointer-events-none hidden sm:block absolute -left-14 top-28 h-7 w-auto object-contain">
 
         <h2 id="faq-heading" class="font-serif font-normal text-[clamp(30px,3.8vw,42px)] tracking-[-0.015em] leading-[1.12] text-ink">
           FAQs
@@ -994,31 +873,7 @@
     <!-- Light Section 5: Unified Final CTA Module -->
     <section aria-labelledby="cta-heading" class="w-full bg-white pt-6 pb-16 text-center">
       <div class="mx-auto max-w-[680px] px-5 sm:px-8">
-        <svg viewBox="0 0 180 155" class="mx-auto h-[116px] w-auto text-ink" fill="none" aria-hidden="true">
-          <g transform="translate(108, 22) rotate(12)">
-            <rect x="0" y="0" width="38" height="24" rx="3" fill="#faf8f5" stroke="currentColor" stroke-width="2"></rect>
-            <line x1="8" y1="8" x2="28" y2="8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></line>
-            <line x1="8" y1="14" x2="22" y2="14" stroke="#6b635b" stroke-width="1.6" stroke-linecap="round"></line>
-            <circle cx="31" cy="17" r="2" fill="#3d281f"></circle>
-          </g>
-          <path d="M56 88 C55 68, 59 54, 64 46 L68 30 L80 42 C86 40, 94 40, 100 42 L112 30 L116 46 C121 54, 124 68, 123 88" fill="#ffffff" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
-          <path d="M69 37 L71 44 L76 42" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-          <path d="M111 37 L109 44 L104 42" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
-          <circle cx="79" cy="60" r="2.2" fill="currentColor"></circle>
-          <circle cx="101" cy="60" r="2.2" fill="currentColor"></circle>
-          <path d="M88 66 L92 66 L90 69 Z" fill="currentColor"></path>
-          <path d="M84 71 Q90 75 90 69 Q90 75 96 71" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
-          <line x1="50" y1="62" x2="64" y2="64" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></line>
-          <line x1="49" y1="69" x2="63" y2="69" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></line>
-          <line x1="116" y1="64" x2="130" y2="62" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></line>
-          <line x1="117" y1="69" x2="131" y2="69" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></line>
-          <path d="M46 88 L134 88 L128 134 C127 142, 118 147, 90 147 C62 147, 53 142, 52 134 Z" fill="#ffffff" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"></path>
-          <ellipse cx="90" cy="88" rx="44" ry="7" fill="#faf8f5" stroke="currentColor" stroke-width="2.2"></ellipse>
-          <ellipse cx="67" cy="87" rx="6.5" ry="4" fill="#ffffff" stroke="currentColor" stroke-width="2"></ellipse>
-          <ellipse cx="113" cy="87" rx="6.5" ry="4" fill="#ffffff" stroke="currentColor" stroke-width="2"></ellipse>
-          <path d="M133 98 C149 98, 151 124, 130 126" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
-          <path d="M74 116 Q90 122 106 116" stroke="#d4ccc0" stroke-width="1.8" stroke-linecap="round"></path>
-        </svg>
+        <img src="assets/footer.svg" alt="" aria-hidden="true" class="mx-auto h-[120px] w-auto object-contain">
 
         <h2 id="cta-heading" class="mt-3 font-serif font-normal text-[clamp(24px,3.2vw,36px)] sm:whitespace-nowrap tracking-[-0.015em] leading-[1.15] text-ink">
           Claim one of the 50 free beta&nbsp;seats
