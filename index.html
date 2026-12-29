@@ -203,12 +203,12 @@
 
   <main id="main-content">
     <!-- Hero Section -->
-    <section id="early-access" aria-labelledby="hero-heading" class="relative w-full overflow-hidden bg-white pt-8 sm:pt-14 pb-16 sm:pb-20 scroll-mt-24">
+    <section id="early-access" aria-labelledby="hero-heading" class="relative w-full bg-white pt-8 sm:pt-14 pb-20 sm:pb-24 scroll-mt-24">
       <div class="mx-auto max-w-[1040px] px-5 sm:px-8 text-center">
         <!-- Mobile / smaller screen hero SVGs (side by side, no spacing) -->
         <div class="mb-5 flex lg:hidden items-center justify-center gap-0" aria-hidden="true">
-          <img src="assets/top-left.svg" alt="" class="h-[84px] w-auto object-contain">
-          <img src="assets/bottom-right.svg" alt="" class="h-[84px] w-auto object-contain">
+          <img src="assets/top-left.svg" alt="" class="h-[88px] w-auto object-contain">
+          <img src="assets/bottom-right.svg" alt="" class="h-[88px] w-auto object-contain">
         </div>
 
         <h1 id="hero-heading" class="mx-auto max-w-[760px] font-serif font-normal text-[clamp(30px,5vw,56px)] tracking-[-0.02em] leading-[1.1] text-ink">
@@ -237,10 +237,10 @@
 
         <!-- Hero App Stage + Surrounding Large-Screen SVGs -->
         <div class="relative mx-auto mt-10 sm:mt-12 max-w-[960px] pb-4">
-          <img src="assets/top-left.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -left-8 -top-16 w-[155px] h-auto object-contain opacity-95">
-          <img src="assets/bottom-left.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -left-6 -bottom-6 w-[135px] h-auto object-contain opacity-95">
-          <img src="assets/top-right.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -right-8 -top-14 w-[165px] h-auto object-contain opacity-95">
-          <img src="assets/bottom-right.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -right-4 -bottom-4 w-[125px] h-auto object-contain opacity-95">
+          <img src="assets/top-left.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -left-8 -top-16 w-[160px] h-auto object-contain">
+          <img src="assets/bottom-left.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -left-6 -bottom-6 w-[140px] h-auto object-contain">
+          <img src="assets/top-right.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -right-8 -top-14 w-[170px] h-auto object-contain">
+          <img src="assets/bottom-right.svg" alt="" aria-hidden="true" class="pointer-events-none hidden lg:block absolute -right-4 -bottom-4 w-[126px] h-auto object-contain">
 
           <!-- Centerpiece App Mock (Studio Edit View) -->
           <div class="relative z-10 mx-auto max-w-[700px] overflow-hidden rounded-2xl border border-hairline bg-warmPaper font-toolkitSans text-left text-ink shadow-[0_24px_60px_-22px_rgba(28,25,23,0.16)]" aria-label="Research Readout desktop app preview showing a slide editor and locked participant quote">
@@ -359,14 +359,14 @@
     </section>
 
     <!-- Dark Section 1: How to use Research Readout -->
-    <section id="how-it-works" aria-labelledby="how-heading" class="w-full bg-darkBand py-14 sm:py-20 text-[#f7f5f0] scroll-mt-20">
+    <section id="how-it-works" aria-labelledby="how-heading" class="relative w-full bg-darkBand pt-14 sm:pt-16 pb-16 sm:pb-20 text-[#f7f5f0] scroll-mt-20">
       <div class="mx-auto max-w-[940px] px-5 sm:px-8">
-        <!-- Small-screen centered gear SVG above section -->
-        <div class="mb-4 flex md:hidden items-center justify-center" aria-hidden="true">
-          <img src="assets/gear.svg" alt="" class="h-[110px] w-auto object-contain opacity-95">
+        <!-- Small-screen header spot above section -->
+        <div class="mb-5 flex md:hidden items-center justify-center" aria-hidden="true">
+          <img src="assets/gear.svg" alt="" class="w-[155px] h-auto object-contain brightness-0 invert">
         </div>
 
-        <div class="flex items-start justify-between gap-6">
+        <div class="relative flex items-start justify-between gap-6">
           <div class="max-w-[560px]">
             <span class="inline-flex items-center rounded-full border border-white/20 bg-white/10 px-3 py-1 font-mono text-[10.5px] font-medium uppercase tracking-[0.1em] text-[#e5dfd6]">
               Step-by-step guide
@@ -378,8 +378,10 @@
               Built for researchers and product teams who need a sharp readout without days of slide assembly. Switch steps below to preview each&nbsp;view.
             </p>
           </div>
-          <div class="hidden md:flex shrink-0 items-center justify-end" aria-hidden="true">
-            <img src="assets/gear.svg" alt="" class="h-[140px] w-auto object-contain opacity-95">
+
+          <!-- Desktop editorial bridge: straddles light hero above & charcoal section below -->
+          <div class="hidden md:flex relative w-[225px] shrink-0 items-center justify-end" aria-hidden="true">
+            <img src="assets/gear.svg" alt="" class="relative z-10 -mt-24 w-[215px] h-auto object-contain brightness-0 invert">
           </div>
         </div>
 
@@ -697,9 +699,9 @@
     <!-- Dark Section 3: Why Research Readout -->
     <section id="why-readout" aria-labelledby="why-heading" class="w-full bg-darkBand py-14 sm:py-20 text-[#f7f5f0] scroll-mt-20">
       <div class="mx-auto max-w-[940px] px-5 sm:px-8">
-        <!-- Small-screen centered SVG above section -->
+        <!-- Small-screen centered SVG above section (inverted white on dark) -->
         <div class="mb-4 flex md:hidden items-center justify-center" aria-hidden="true">
-          <img src="assets/why-readout.svg" alt="" class="h-[88px] w-auto object-contain opacity-95">
+          <img src="assets/why-readout.svg" alt="" class="h-[88px] w-auto object-contain brightness-0 invert">
         </div>
 
         <div class="flex items-start justify-between gap-6">
@@ -712,14 +714,19 @@
             </p>
           </div>
           <div class="hidden md:flex items-center justify-end shrink-0" aria-hidden="true">
-            <img src="assets/why-readout.svg" alt="" class="h-[104px] w-auto object-contain opacity-95">
+            <img src="assets/why-readout.svg" alt="" class="h-[104px] w-auto object-contain brightness-0 invert">
           </div>
         </div>
 
         <div class="mt-9 space-y-5">
           <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center rounded-2xl bg-warmPaper p-6 sm:p-7 text-ink shadow-sm">
             <div class="md:col-span-5">
-              <h3 class="font-serif font-normal text-[clamp(22px,2.5vw,27px)] leading-[1.22] text-ink">
+              <!-- Search / evidence icon matching the other two tiles -->
+              <svg class="h-4 w-4 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="10.5" cy="10.5" r="6"></circle>
+                <path stroke-linecap="round" d="M15 15l4.5 4.5"></path>
+              </svg>
+              <h3 class="mt-2.5 font-serif font-normal text-[clamp(22px,2.5vw,27px)] leading-[1.22] text-ink">
                 Lead with the thesis, back it with&nbsp;proof
               </h3>
               <p class="mt-2.5 text-[14.5px] leading-[1.65] text-muted">
@@ -871,18 +878,18 @@
     </section>
 
     <!-- Light Section 5: Unified Final CTA Module -->
-    <section aria-labelledby="cta-heading" class="w-full bg-white pt-6 pb-16 text-center">
+    <section aria-labelledby="cta-heading" class="w-full bg-white pt-8 pb-20 text-center">
       <div class="mx-auto max-w-[680px] px-5 sm:px-8">
-        <img src="assets/footer.svg" alt="" aria-hidden="true" class="mx-auto h-[120px] w-auto object-contain">
+        <img src="assets/footer.svg" alt="" aria-hidden="true" class="mx-auto h-[124px] w-auto object-contain">
 
-        <h2 id="cta-heading" class="mt-3 font-serif font-normal text-[clamp(24px,3.2vw,36px)] sm:whitespace-nowrap tracking-[-0.015em] leading-[1.15] text-ink">
+        <h2 id="cta-heading" class="mt-7 font-serif font-normal text-[clamp(24px,3.2vw,36px)] sm:whitespace-nowrap tracking-[-0.015em] leading-[1.15] text-ink">
           Claim one of the 50 free beta&nbsp;seats
         </h2>
-        <p class="mt-2 text-[15px] text-muted">
+        <p class="mt-2.5 text-[15px] text-muted">
           Free for life. You will get an invite to download the&nbsp;app.
         </p>
 
-        <div id="footer-early-access" class="mx-auto mt-6 max-w-[440px] scroll-mt-24">
+        <div id="footer-early-access" class="mx-auto mt-9 max-w-[440px] scroll-mt-24">
           <form class="waitlist-form relative flex flex-col min-[420px]:flex-row items-stretch min-[420px]:items-center gap-2 min-[420px]:gap-0 rounded-2xl min-[420px]:rounded-full border border-hairline bg-white p-2 min-[420px]:p-1.5 shadow-[0_8px_26px_-12px_rgba(28,25,23,0.2)] transition-shadow">
             <span class="pointer-events-none absolute -top-2.5 left-5 bg-white px-2 font-mono text-[10px] font-medium uppercase tracking-[0.09em] text-forest">
               First 50 beta seats free
