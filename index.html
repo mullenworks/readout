@@ -292,36 +292,46 @@
 
             <div class="grid grid-cols-1 md:grid-cols-12 gap-3.5 p-3 sm:p-4 items-stretch">
               <div class="md:col-span-8 flex flex-col justify-between gap-2">
-                <article class="sm:aspect-video w-full bg-slidePaper border border-hairline px-4 sm:px-6 py-4 flex flex-col justify-between gap-3 shadow-sm">
-                  <div class="font-slideBody text-[9px] font-bold uppercase tracking-[0.14em] text-slideMuted">
-                    FIELD NOTE / LIVE STATUS
+                <article class="sm:aspect-video w-full bg-slidePaper border border-hairline px-4 sm:px-6 py-4 flex flex-col justify-between gap-2.5 shadow-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-slideBody text-[8.5px] font-bold uppercase tracking-[0.14em] text-slideMuted">
+                      FINDING 03 / LIVE STATUS
+                    </span>
+                    <span class="font-slideBody text-[8.5px] text-slideMuted tabular-nums">
+                      3 of 5 participants
+                    </span>
                   </div>
-                  <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-4 items-center my-auto">
-                    <div class="sm:col-span-6 space-y-1.5">
-                      <p class="font-slideHeadline text-[17px] font-bold leading-tight text-slideInk">
-                        The cost of looking&nbsp;live.
-                      </p>
-                      <p class="font-slideBody text-[10px] sm:text-[8.5px] leading-relaxed text-slideInk">
-                        A participant described a monitoring view that stopped updating while its green indicator stayed&nbsp;green.
-                      </p>
-                      <p class="font-slideBody text-[10px] sm:text-[8.5px] leading-relaxed text-slideMuted">
-                        Others described delayed updates through tough corporate network tooling and manual refreshes to confirm a chart was&nbsp;current.
-                      </p>
-                    </div>
-                    <div class="sm:col-span-6 space-y-2">
-                      <blockquote>
-                        <p class="font-quote italic text-[14px] sm:text-[13px] leading-snug text-slideInk">
-                          “The monitoring tool is the thing you&nbsp;trust.”
+                  <div class="my-auto space-y-2">
+                    <p class="font-slideHeadline text-[17px] font-bold leading-tight text-slideInk">
+                      The cost of looking&nbsp;live.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 sm:gap-4 items-start">
+                      <div class="sm:col-span-6 space-y-1.5">
+                        <p class="font-slideBody text-[9.5px] sm:text-[8px] leading-snug text-slideInk">
+                          One engineer (P1) described a monitoring view that stopped updating while its green indicator stayed&nbsp;green.
                         </p>
-                        <footer class="mt-0.5 font-slideBody text-[8.5px] sm:text-[7.5px] font-bold text-slideMuted">
-                          — Senior site reliability engineer,&nbsp;fintech
-                        </footer>
-                      </blockquote>
-                      <div>
-                        <div class="font-slideBody text-[9px] sm:text-[8px] font-bold text-slideInk">A design implication</div>
-                        <p class="font-slideBody text-[9px] sm:text-[8px] leading-snug text-slideMuted">
-                          Show freshness, reconnection state, and uncertainty clearly enough to support time-sensitive&nbsp;choices.
+                        <p class="font-slideBody text-[9.5px] sm:text-[8px] leading-snug text-slideInk">
+                          Two others (P3, P5) described delayed updates through corporate network tooling and manual refreshes to confirm a chart was&nbsp;current.
                         </p>
+                        <p class="font-slideBody text-[9.5px] sm:text-[8px] leading-snug text-slideInk">
+                          Checking the monitor becomes a second monitoring&nbsp;task.
+                        </p>
+                      </div>
+                      <div class="sm:col-span-6 space-y-2">
+                        <blockquote>
+                          <p class="font-quote italic text-[14px] sm:text-[13px] leading-snug text-slideInk">
+                            “The monitoring tool is the thing you&nbsp;trust.”
+                          </p>
+                          <footer class="mt-0.5 font-slideBody text-[8px] sm:text-[7.2px] font-bold text-slideMuted">
+                            — Senior site reliability engineer, fintech&nbsp;(P1)
+                          </footer>
+                        </blockquote>
+                        <div>
+                          <div class="font-slideBody text-[8.5px] sm:text-[7.8px] font-bold text-slideInk">A design implication</div>
+                          <p class="font-slideBody text-[8.5px] sm:text-[7.5px] leading-snug text-slideMuted">
+                            Surface explicit last-updated timestamps, replace silent green with a degraded-state indicator when streams lag, and provide a one-click&nbsp;refresh.
+                          </p>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -333,7 +343,7 @@
                 <div class="flex items-center justify-center gap-1.5 text-[10px] text-ink" aria-hidden="true">
                   <span class="inline-flex h-5 w-5 items-center justify-center rounded-full border border-hairline bg-white">‹</span>
                   <span class="inline-flex h-5 items-center gap-1 rounded-full border border-hairline bg-white px-2.5 font-medium">
-                    7 of 15 · The Stories <span class="text-[8px] text-muted">▾</span>
+                    7 of 15 · Findings <span class="text-[8px] text-muted">▾</span>
                   </span>
                   <span class="inline-flex h-5 w-5 items-center justify-center rounded-full border border-hairline bg-white">›</span>
                 </div>
@@ -350,13 +360,13 @@
                   <div>
                     <div class="text-[9px] font-medium text-muted">Observation</div>
                     <div class="mt-0.5 rounded border border-hairline bg-warmPaper px-2 py-1 text-[9px] leading-snug text-ink">
-                      A participant described a monitoring view that stopped updating while its green indicator stayed green.
+                      One engineer (P1) described a monitoring view that stopped updating while its green indicator stayed green.
                     </div>
                   </div>
                   <div>
                     <div class="text-[9px] font-medium text-muted">Design implication</div>
                     <div class="mt-0.5 rounded border border-hairline bg-warmPaper px-2 py-1 text-[9px] leading-snug text-ink">
-                      Show freshness, reconnection state, and uncertainty clearly enough to support time-sensitive choices.
+                      Surface explicit last-updated timestamps, replace silent green with a degraded-state indicator when streams lag, and provide a one-click refresh.
                     </div>
                   </div>
                 </div>
@@ -519,7 +529,7 @@
                       <span class="mt-0.5 inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded bg-ink text-[8.5px] text-white" aria-hidden="true">✓</span>
                       <div>
                         <p class="text-[11px] font-medium leading-snug text-ink">
-                          1. Alert triage starts in private Slack threads rather than the monitoring console.
+1. Alert triage starts in private Slack threads rather than the monitoring console.
                         </p>
                         <p class="mt-0.5 font-toolkitMono text-[9.5px] text-muted">7 of 10 participants</p>
                       </div>
@@ -530,7 +540,7 @@
                       <span class="mt-0.5 inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded bg-ink text-[8.5px] text-white" aria-hidden="true">✓</span>
                       <div>
                         <p class="text-[11px] leading-snug text-ink">
-                          2. Engineers distrust shared wiki runbooks and maintain private notes instead.
+2. Engineers distrust shared wiki runbooks and maintain private notes instead.
                         </p>
                         <p class="mt-0.5 font-toolkitMono text-[9.5px] text-muted">6 of 10 participants</p>
                       </div>
@@ -573,30 +583,47 @@
             <div id="how-panel-3" class="how-panel">
               <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-stretch">
                 <div class="sm:col-span-8 flex flex-col justify-between gap-2">
-                  <article class="sm:aspect-video w-full bg-slidePaper border border-hairline px-4 sm:px-5 py-4 flex flex-col justify-between gap-2 shadow-sm">
-                    <div class="font-slideBody text-[8.5px] font-bold uppercase tracking-[0.14em] text-slideMuted">
-                      FIELD NOTE / LIVE STATUS
+                  <article class="sm:aspect-video w-full bg-slidePaper border border-hairline px-4 sm:px-6 py-4 flex flex-col justify-between gap-2.5 shadow-sm">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="font-slideBody text-[8.5px] font-bold uppercase tracking-[0.14em] text-slideMuted">
+                        FINDING 03 / LIVE STATUS
+                      </span>
+                      <span class="font-slideBody text-[8.5px] text-slideMuted tabular-nums">
+                        3 of 5 participants
+                      </span>
                     </div>
-                    <div class="space-y-1.5 my-auto">
-                      <p class="font-slideHeadline text-[17px] font-bold leading-tight text-slideInk">
-                        The cost of looking live.
+                    <div class="my-auto space-y-2.5">
+                      <p class="font-slideHeadline text-[18px] sm:text-[20px] font-bold leading-tight text-slideInk">
+                        The cost of looking&nbsp;live.
                       </p>
-                      <p class="font-slideBody text-[10px] leading-relaxed text-slideInk">
-                        A participant described a monitoring view that stopped updating while its green indicator stayed green.
-                      </p>
-                      <blockquote>
-                        <p class="font-quote italic text-[14.5px] leading-snug text-slideInk">
-                          “The monitoring tool is the thing you trust.”
-                        </p>
-                        <footer class="mt-0.5 font-slideBody text-[8.5px] font-bold text-slideMuted">
-                          — Senior site reliability engineer, fintech
-                        </footer>
-                      </blockquote>
-                      <div>
-                        <div class="font-slideBody text-[9px] font-bold text-slideInk">A design implication</div>
-                        <p class="font-slideBody text-[9px] leading-snug text-slideMuted">
-                          Show freshness, reconnection state, and uncertainty clearly enough to support time-sensitive choices.
-                        </p>
+                      <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-start">
+                        <div class="sm:col-span-6 space-y-2">
+                          <p class="font-slideBody text-[10px] leading-snug text-slideInk">
+                            One engineer (P1) described a monitoring view that stopped updating while its green indicator stayed&nbsp;green.
+                          </p>
+                          <p class="font-slideBody text-[10px] leading-snug text-slideInk">
+                            Two others (P3, P5) described delayed updates through corporate network tooling and manual refreshes to confirm a chart was&nbsp;current.
+                          </p>
+                          <p class="font-slideBody text-[10px] leading-snug text-slideInk">
+                            Checking the monitor becomes a second monitoring&nbsp;task.
+                          </p>
+                        </div>
+                        <div class="sm:col-span-6 space-y-2.5">
+                          <blockquote>
+                            <p class="font-quote italic text-[15px] leading-snug text-slideInk">
+                              “The monitoring tool is the thing you&nbsp;trust.”
+                            </p>
+                            <footer class="mt-0.5 font-slideBody text-[8.5px] font-bold text-slideMuted">
+                              — Senior site reliability engineer, fintech&nbsp;(P1)
+                            </footer>
+                          </blockquote>
+                          <div>
+                            <div class="font-slideBody text-[9px] font-bold text-slideInk">A design implication</div>
+                            <p class="font-slideBody text-[8.5px] leading-snug text-slideMuted">
+                              Surface explicit last-updated timestamps, replace silent green with a degraded-state indicator when streams lag, and provide a one-click&nbsp;refresh.
+                            </p>
+                          </div>
+                        </div>
                       </div>
                     </div>
                     <div class="flex justify-end">
@@ -606,7 +633,7 @@
                   <div class="flex items-center justify-center gap-1.5 text-[10px] text-ink" aria-hidden="true">
                     <span class="inline-flex h-5 w-5 items-center justify-center rounded-full border border-hairline bg-white">‹</span>
                     <span class="inline-flex h-5 items-center gap-1 rounded-full border border-hairline bg-white px-2.5 font-medium">
-                      7 of 15 · The Stories <span class="text-[8px] text-muted">▾</span>
+                      7 of 15 · Findings <span class="text-[8px] text-muted">▾</span>
                     </span>
                     <span class="inline-flex h-5 w-5 items-center justify-center rounded-full border border-hairline bg-white">›</span>
                   </div>
@@ -623,13 +650,13 @@
                     <div>
                       <div class="text-[9px] font-medium text-muted">Observation</div>
                       <div class="mt-0.5 rounded border border-hairline bg-warmPaper px-2 py-1 text-[9px] leading-snug text-ink">
-                        A participant described a monitoring view that stopped updating while its green indicator stayed green.
+                        One engineer (P1) described a monitoring view that stopped updating while its green indicator stayed green.
                       </div>
                     </div>
                     <div>
                       <div class="text-[9px] font-medium text-muted">Design implication</div>
                       <div class="mt-0.5 rounded border border-hairline bg-warmPaper px-2 py-1 text-[9px] leading-snug text-ink">
-                        Show freshness, reconnection state, and uncertainty clearly.
+                        Surface explicit last-updated timestamps, replace silent green with a degraded-state indicator when streams lag, and provide a one-click refresh.
                       </div>
                     </div>
                   </div>
