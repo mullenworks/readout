@@ -991,19 +991,48 @@
       window.addEventListener('resize', updateHeaderTheme, { passive: true });
       updateHeaderTheme();
 
+const WAITLIST_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzpSSsHUGU2DVr4lQg8M8H_bbfyOQzu4u4u37mh87XtUJ8EWUyvUtEox6X-yIeWbIFK/exec';
       const footerInput = document.getElementById('footer-email-input');
+
       document.querySelectorAll('.waitlist-form').forEach((form) => {
         const input = form.querySelector('input[type="email"]');
+        const button = form.querySelector('button[type="submit"]');
         const note = form.parentElement?.querySelector('.waitlist-note');
+        const source = form.closest('#footer-early-access') ? 'footer' : 'hero';
         if (!input || !note) return;
-        form.addEventListener('submit', (e) => {
+
+        form.addEventListener('submit', async (e) => {
           e.preventDefault();
           const email = input.value.trim();
           if (!email) return;
-          note.textContent = `You're on the list (${email}) — watch your inbox for your macOS beta invite.`;
-          note.classList.remove('text-muted');
-          note.classList.add('text-forest', 'font-semibold');
-          input.value = '';
+
+          if (button) {
+            button.disabled = true;
+            button.textContent = 'Saving...';
+          }
+
+          try {
+            await fetch(WAITLIST_ENDPOINT, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify({ email, source })
+            });
+
+            note.textContent = `You're on the list (${email}) — watch your inbox for your macOS beta invite.`;
+            note.classList.remove('text-muted', 'text-red-700');
+            note.classList.add('text-forest', 'font-semibold');
+            input.value = '';
+          } catch (err) {
+            note.textContent = 'Could not save right now — please try again in a moment.';
+            note.classList.remove('text-muted', 'text-forest');
+            note.classList.add('text-red-700', 'font-semibold');
+          } finally {
+            if (button) {
+              button.disabled = false;
+              button.textContent = 'Claim my seat';
+            }
+          }
         });
       });
 
