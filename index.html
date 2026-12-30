@@ -79,6 +79,33 @@
       box-shadow: 0 0 0 2px rgba(31, 78, 61, 0.16), 0 8px 24px -12px rgba(28, 25, 23, 0.22);
     }
 
+    /* Sticky header dynamic dark/light transitions */
+    #site-header {
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+    }
+    #site-header a,
+    #site-header svg {
+      transition: color 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+    }
+
+    #site-header.header-dark {
+      background-color: rgba(51, 49, 46, 0.95);
+      border-bottom-color: rgba(255, 255, 255, 0.14);
+    }
+    #site-header.header-dark .header-logo-link,
+    #site-header.header-dark .header-logo-text,
+    #site-header.header-dark .header-logo-svg {
+      color: #f7f5f0;
+    }
+    #site-header.header-dark .header-cta {
+      background-color: transparent;
+      border-color: rgba(247, 245, 240, 0.35);
+      color: #f7f5f0;
+    }
+    #site-header.header-dark .header-cta:hover {
+      border-color: rgba(247, 245, 240, 0.8);
+    }
+
     .skip-link {
       position: absolute;
       width: 1px;
@@ -183,18 +210,18 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- Top Header -->
-  <header class="sticky top-0 z-50 w-full border-b border-hairline bg-white/95 backdrop-blur-md">
+  <header id="site-header" class="sticky top-0 z-50 w-full border-b border-hairline bg-white/95 backdrop-blur-md">
     <div class="mx-auto flex min-h-[64px] sm:min-h-[72px] max-w-[1040px] items-center justify-between gap-4 px-5 sm:px-8">
-      <a href="#" class="inline-flex items-center gap-2.5 text-ink no-underline shrink-0" aria-label="Research Readout by MULLEN home">
-        <svg class="h-8 w-8 shrink-0 text-espresso" viewBox="0 0 114 114" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <a href="#" class="header-logo-link inline-flex items-center gap-2.5 text-ink no-underline shrink-0" aria-label="Research Readout by MULLEN home">
+        <svg class="header-logo-svg h-8 w-8 shrink-0 text-espresso" viewBox="0 0 114 114" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M19.8906 93.7693V39.7808C19.8906 29.5871 28.1666 21.311 38.3604 21.311C48.5541 21.311 56.8301 29.5871 56.8301 39.7808V93.7693M56.8301 39.7808C56.8301 29.5871 65.1061 21.311 75.2999 21.311C85.4936 21.311 93.7696 29.5871 93.7696 39.7808V93.7693" stroke-width="6.5" stroke-linecap="square" stroke="currentColor"/>
           <path d="M29.8359 93.7696V42.6226C29.8359 37.9178 33.6556 34.0981 38.3604 34.0981C43.0652 34.0981 46.8849 37.9178 46.8849 42.6226V93.7696M66.7754 42.6226C66.7754 37.9178 70.5951 34.0981 75.2999 34.0981C80.0047 34.0981 83.8244 37.9178 83.8244 42.6226V93.7696" stroke-width="6.5" stroke-linecap="square" stroke="currentColor"/>
         </svg>
-        <span class="font-serif text-[18px] tracking-[-0.01em] text-ink">Research Readout</span>
+        <span class="header-logo-text font-serif text-[18px] tracking-[-0.01em] text-ink">Research Readout</span>
       </a>
 
       <nav aria-label="Primary" class="flex items-center">
-        <a href="#footer-early-access" data-focus-footer-waitlist class="btn-mullen inline-flex min-h-[40px] sm:min-h-[42px] items-center justify-center rounded-full border border-hairline bg-white px-4 sm:px-5 py-2 text-[13.5px] font-semibold text-ink hover:border-ink/40 no-underline whitespace-nowrap">
+        <a href="#footer-early-access" data-focus-footer-waitlist class="header-cta btn-mullen inline-flex min-h-[40px] sm:min-h-[42px] items-center justify-center rounded-full border border-hairline bg-white px-4 sm:px-5 py-2 text-[13.5px] font-semibold text-ink hover:border-ink/40 no-underline whitespace-nowrap">
           Get early access
         </a>
       </nav>
@@ -244,24 +271,22 @@
 
           <!-- Centerpiece App Mock (Studio Edit View) -->
           <div class="relative z-10 mx-auto max-w-[700px] overflow-hidden rounded-2xl border border-hairline bg-warmPaper font-toolkitSans text-left text-ink shadow-[0_24px_60px_-22px_rgba(28,25,23,0.16)]" aria-label="Research Readout desktop app preview showing a slide editor and locked participant quote">
-            <div class="flex flex-wrap sm:grid sm:grid-cols-[1fr_auto_1fr] items-center justify-between gap-2 sm:gap-3 border-b border-hairline bg-white/95 px-3 sm:px-4 py-2">
-              <div class="flex items-center gap-2 min-w-0">
-                <div class="flex items-center gap-1 shrink-0" aria-hidden="true">
-                  <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
-                  <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
-                  <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
-                </div>
-                <span class="ml-1 hidden min-[420px]:inline font-toolkitSerif text-[11.5px] text-ink truncate">Research Readout Toolkit</span>
+            <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-3 border-b border-hairline bg-white/95 px-3 sm:px-4 py-2">
+              <div class="flex items-center gap-1 shrink-0 justify-self-start" aria-hidden="true">
+                <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
+                <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
+                <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
               </div>
-              <div class="flex items-center gap-0.5 rounded-full bg-stoneBg p-0.5 text-[10px] shrink-0" aria-hidden="true">
+              <div class="flex items-center gap-0.5 rounded-full bg-stoneBg p-0.5 text-[10px] shrink-0 justify-self-center" aria-hidden="true">
                 <span class="rounded-full px-2 sm:px-2.5 py-0.5 font-medium text-muted">1 Setup</span>
                 <span class="rounded-full px-2 sm:px-2.5 py-0.5 font-medium text-muted">2 Review</span>
                 <span class="rounded-full bg-ink px-2 sm:px-2.5 py-0.5 font-medium text-white">3 Edit</span>
               </div>
-              <div class="hidden sm:flex items-center justify-end gap-2">
+              <div class="hidden sm:flex items-center justify-end gap-2 justify-self-end">
                 <span class="text-[10px] text-muted">Saved</span>
                 <span class="rounded-full bg-ink px-3 py-0.5 text-[10px] font-medium text-white">Export PDF</span>
               </div>
+              <div class="sm:hidden" aria-hidden="true"></div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-12 gap-3.5 p-3 sm:p-4 items-stretch">
@@ -387,23 +412,21 @@
 
         <!-- Full-width Interactive UI Reference -->
         <div class="mt-8 overflow-hidden rounded-2xl border border-white/15 bg-warmPaper font-toolkitSans text-ink shadow-[0_24px_60px_-20px_rgba(0,0,0,0.45)]">
-          <div class="flex flex-wrap sm:grid sm:grid-cols-[1fr_auto_1fr] items-center justify-between gap-2 border-b border-hairline bg-white/95 px-3 sm:px-4 py-2">
-            <div class="flex items-center gap-2 min-w-0">
-              <div class="flex items-center gap-1 shrink-0" aria-hidden="true">
-                <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
-                <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
-                <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
-              </div>
-              <span class="ml-1 hidden min-[440px]:inline font-toolkitSerif text-[11.5px] text-ink truncate">Research Readout Toolkit</span>
+          <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-2 border-b border-hairline bg-white/95 px-3 sm:px-4 py-2">
+            <div class="flex items-center gap-1 shrink-0 justify-self-start" aria-hidden="true">
+              <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
+              <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
+              <span class="h-2 w-2 rounded-full bg-[#e0d9cf]"></span>
             </div>
-            <div class="flex items-center gap-0.5 rounded-full bg-stoneBg p-0.5 text-[10.5px] shrink-0" role="group" aria-label="App step preview">
+            <div class="flex items-center gap-0.5 rounded-full bg-stoneBg p-0.5 text-[10.5px] shrink-0 justify-self-center" role="group" aria-label="App step preview">
               <button type="button" data-how-pill="1" aria-pressed="true" class="how-app-pill rounded-full bg-ink px-2.5 py-1 font-medium text-white cursor-pointer transition-colors">1 Setup</button>
               <button type="button" data-how-pill="2" aria-pressed="false" class="how-app-pill rounded-full px-2.5 py-1 font-medium text-muted hover:text-ink cursor-pointer transition-colors">2 Review</button>
               <button type="button" data-how-pill="3" aria-pressed="false" class="how-app-pill rounded-full px-2.5 py-1 font-medium text-muted hover:text-ink cursor-pointer transition-colors">3 Edit</button>
             </div>
-            <div id="how-toolbar-right" class="hidden sm:flex items-center justify-end gap-1.5" aria-hidden="true">
+            <div id="how-toolbar-right" class="hidden sm:flex items-center justify-end gap-1.5 justify-self-end" aria-hidden="true">
               <span class="rounded-full bg-ink px-3 py-0.5 text-[10px] font-medium text-white">Synthesize</span>
             </div>
+            <div class="sm:hidden" aria-hidden="true"></div>
           </div>
 
           <div class="bg-warmPaper p-4 sm:p-5 min-h-[340px]">
@@ -495,7 +518,7 @@
                       <span class="mt-0.5 inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded bg-ink text-[8.5px] text-white" aria-hidden="true">✓</span>
                       <div>
                         <p class="text-[11px] font-medium leading-snug text-ink">
-                          1. Alert triage starts in private Slack threads rather than the monitoring console.
+1. Alert triage starts in private Slack threads rather than the monitoring console.
                         </p>
                         <p class="mt-0.5 font-toolkitMono text-[9.5px] text-muted">7 of 10 participants</p>
                       </div>
@@ -506,7 +529,7 @@
                       <span class="mt-0.5 inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded bg-ink text-[8.5px] text-white" aria-hidden="true">✓</span>
                       <div>
                         <p class="text-[11px] leading-snug text-ink">
-                          2. Engineers distrust shared wiki runbooks and maintain private notes instead.
+2. Engineers distrust shared wiki runbooks and maintain private notes instead.
                         </p>
                         <p class="mt-0.5 font-toolkitMono text-[9.5px] text-muted">6 of 10 participants</p>
                       </div>
@@ -635,11 +658,11 @@
     <!-- Light Section 2: Match the framing to your audience (2x2 on small screens, 4 across on md+) -->
     <section aria-labelledby="audience-heading" class="w-full bg-white py-14 sm:py-20">
       <div class="mx-auto max-w-[940px] px-5 sm:px-8">
-        <div class="max-w-[580px]">
-          <h2 id="audience-heading" class="font-serif font-normal text-[clamp(24px,4vw,42px)] tracking-[-0.015em] leading-[1.14] text-ink">
+        <div>
+          <h2 id="audience-heading" class="font-serif font-normal text-[clamp(24px,4vw,42px)] sm:whitespace-nowrap tracking-[-0.015em] leading-[1.14] text-ink">
             Match the framing to your&nbsp;audience
           </h2>
-          <p class="mt-3 text-[15px] sm:text-[16px] leading-[1.65] text-muted">
+          <p class="mt-3 max-w-[580px] text-[15px] sm:text-[16px] leading-[1.65] text-muted">
             Optional reader and decision context adjusts what the deck emphasizes without altering a single&nbsp;quote.
           </p>
         </div>
@@ -722,7 +745,7 @@
           <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center rounded-2xl bg-warmPaper p-6 sm:p-7 text-ink shadow-sm">
             <div class="md:col-span-5">
               <!-- Search / evidence icon matching the other two tiles -->
-              <svg class="h-4 w-4 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <svg class="h-6 w-6 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <circle cx="10.5" cy="10.5" r="6"></circle>
                 <path stroke-linecap="round" d="M15 15l4.5 4.5"></path>
               </svg>
@@ -764,7 +787,7 @@
           <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
             <div class="flex flex-col justify-between rounded-2xl bg-warmPaper p-6 sm:p-7 text-ink shadow-sm">
               <div>
-                <svg class="h-4 w-4 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <svg class="h-6 w-6 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path stroke-linecap="round" d="M4 7h16M4 12h12M4 17h8"></path>
                 </svg>
                 <h3 class="mt-2.5 font-serif font-normal text-[clamp(22px,2.5vw,25px)] leading-[1.22] text-ink">
@@ -804,7 +827,7 @@
 
             <div class="flex flex-col justify-between rounded-2xl bg-warmPaper p-6 sm:p-7 text-ink shadow-sm">
               <div>
-                <svg class="h-4 w-4 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <svg class="h-6 w-6 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <rect x="5" y="11" width="14" height="10" rx="2"></rect>
                   <path stroke-linecap="round" d="M8 11V7a4 4 0 018 0v4"></path>
                 </svg>
@@ -865,6 +888,11 @@
           </details>
 
           <details class="q" name="faq">
+            <summary>Who is behind Research Readout?</summary>
+            <p>We're Serpe and Patrick, product and engineering builders with over 30 years of combined experience at Google, JPMorgan Chase, Morgan Stanley, and WordPress. Working closely with researchers, we've seen firsthand how much menial work goes into finalizing a readout right before a team has to decide what to build next. Most AI deck tools run in the cloud and happily hallucinate claims. We wanted a local-first Mac app that keeps sensitive transcripts private and locks every finding to real quotes so the story actually holds up in the room. Built at&nbsp;MULLEN.</p>
+          </details>
+
+          <details class="q" name="faq">
             <summary>How do I send feedback during beta?</summary>
             <p>Reply directly to your beta invite email or use the in-app feedback link, and your notes go straight to the&nbsp;maker.</p>
           </details>
@@ -883,10 +911,10 @@
         <img src="assets/footer.svg" alt="" aria-hidden="true" class="mx-auto h-[124px] w-auto object-contain">
 
         <h2 id="cta-heading" class="mt-7 font-serif font-normal text-[clamp(24px,3.2vw,36px)] sm:whitespace-nowrap tracking-[-0.015em] leading-[1.15] text-ink">
-          Claim one of the 50 free beta&nbsp;seats
+          Claim one of the beta&nbsp;seats
         </h2>
         <p class="mt-2.5 text-[15px] text-muted">
-          Free for life. You will get an invite to download the&nbsp;app.
+          We'll email your download invite when a spot&nbsp;opens.
         </p>
 
         <div id="footer-early-access" class="mx-auto mt-9 max-w-[440px] scroll-mt-24">
@@ -912,37 +940,57 @@
   <footer class="w-full border-t border-hairline bg-white py-10 sm:py-12">
     <div class="mx-auto max-w-[940px] px-5 sm:px-8">
       <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-        <a href="https://mullenstudio.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 text-ink no-underline">
-          <svg class="h-6 w-6 shrink-0 text-espresso" viewBox="0 0 114 114" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M19.8906 93.7693V39.7808C19.8906 29.5871 28.1666 21.311 38.3604 21.311C48.5541 21.311 56.8301 29.5871 56.8301 39.7808V93.7693M56.8301 39.7808C56.8301 29.5871 65.1061 21.311 75.2999 21.311C85.4936 21.311 93.7696 29.5871 93.7696 39.7808V93.7693" stroke-width="6.5" stroke-linecap="square" stroke="currentColor"/>
-            <path d="M29.8359 93.7696V42.6226C29.8359 37.9178 33.6556 34.0981 38.3604 34.0981C43.0652 34.0981 46.8849 37.9178 46.8849 42.6226V93.7696M66.7754 42.6226C66.7754 37.9178 70.5951 34.0981 75.2999 34.0981C80.0047 34.0981 83.8244 37.9178 83.8244 42.6226V93.7696" stroke-width="6.5" stroke-linecap="square" stroke="currentColor"/>
-          </svg>
-          <span class="font-serif text-[19px] tracking-[0.01em] uppercase text-ink">MULLEN</span>
-        </a>
+        <div class="flex flex-col items-start gap-1.5">
+          <a href="https://mullenstudio.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-ink no-underline" aria-label="MULLEN home">
+            <svg class="h-6 w-6 shrink-0 text-espresso" viewBox="0 0 114 114" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M19.8906 93.7693V39.7808C19.8906 29.5871 28.1666 21.311 38.3604 21.311C48.5541 21.311 56.8301 29.5871 56.8301 39.7808V93.7693M56.8301 39.7808C56.8301 29.5871 65.1061 21.311 75.2999 21.311C85.4936 21.311 93.7696 29.5871 93.7696 39.7808V93.7693" stroke-width="6.5" stroke-linecap="square" stroke="currentColor"/>
+              <path d="M29.8359 93.7696V42.6226C29.8359 37.9178 33.6556 34.0981 38.3604 34.0981C43.0652 34.0981 46.8849 37.9178 46.8849 42.6226V93.7696M66.7754 42.6226C66.7754 37.9178 70.5951 34.0981 75.2999 34.0981C80.0047 34.0981 83.8244 37.9178 83.8244 42.6226V93.7696" stroke-width="6.5" stroke-linecap="square" stroke="currentColor"/>
+            </svg>
+          </a>
+          <div class="font-mono text-[11.5px] tracking-[0.02em] text-muted">
+            Research Readout © 2026
+          </div>
+        </div>
 
         <nav aria-label="Footer" class="flex flex-wrap items-center gap-6 text-[13.5px] font-semibold text-ink">
           <a href="https://mullenstudio.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 no-underline hover:text-espresso transition-colors">
             mullenstudio.com
+            <svg class="h-3 w-3 shrink-0" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3.5 10.5L10.5 3.5M4.8 3.5H10.5V9.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
-          <a href="https://www.linkedin.com/in/serpeboyer/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 underline underline-offset-4 hover:text-espresso transition-colors">
+          <a href="https://www.linkedin.com/in/serpeboyer/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 no-underline hover:text-espresso transition-colors">
             LinkedIn
             <svg class="h-3 w-3 shrink-0" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3.5 10.5L10.5 3.5M4.8 3.5H10.5V9.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
-          <a href="https://substack.com/@serpeboyer" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 underline underline-offset-4 hover:text-espresso transition-colors">
+          <a href="https://substack.com/@serpeboyer" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 no-underline hover:text-espresso transition-colors">
             Substack
             <svg class="h-3 w-3 shrink-0" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3.5 10.5L10.5 3.5M4.8 3.5H10.5V9.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
         </nav>
-      </div>
-
-      <div class="mt-5 font-mono text-[11.5px] tracking-[0.02em] text-muted">
-        © 2026 MULLEN™ · Research Readout
       </div>
     </div>
   </footer>
 
   <script>
     (() => {
+      // Dynamic sticky header color inversion based on overlapping dark section
+      const header = document.getElementById('site-header');
+      const darkSections = [...document.querySelectorAll('section.bg-darkBand')];
+
+      function updateHeaderTheme() {
+        if (!header || !darkSections.length) return;
+        const headerRect = header.getBoundingClientRect();
+        const probeY = headerRect.top + headerRect.height / 2;
+        const overDark = darkSections.some((sec) => {
+          const rect = sec.getBoundingClientRect();
+          return rect.top <= probeY && rect.bottom >= probeY;
+        });
+        header.classList.toggle('header-dark', overDark);
+      }
+
+      window.addEventListener('scroll', updateHeaderTheme, { passive: true });
+      window.addEventListener('resize', updateHeaderTheme, { passive: true });
+      updateHeaderTheme();
+
       const footerInput = document.getElementById('footer-email-input');
       document.querySelectorAll('.waitlist-form').forEach((form) => {
         const input = form.querySelector('input[type="email"]');
