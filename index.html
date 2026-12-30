@@ -251,6 +251,7 @@
             <span class="pointer-events-none absolute -top-2.5 left-5 bg-white px-2 font-mono text-[10px] font-medium uppercase tracking-[0.09em] text-forest">
               First 50 beta seats free
             </span>
+            <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;" aria-hidden="true">
             <label for="hero-email-input" class="sr-only">Email address</label>
             <input id="hero-email-input" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com" class="min-w-0 flex-1 rounded-full bg-transparent px-4 py-2.5 min-[420px]:py-2 text-[15px] text-ink placeholder:text-muted">
             <button type="submit" class="btn-mullen shrink-0 min-h-[44px] rounded-full bg-forest hover:bg-forestHover px-5 py-2.5 text-[13.5px] font-semibold text-white cursor-pointer shadow-sm">
@@ -518,7 +519,7 @@
                       <span class="mt-0.5 inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded bg-ink text-[8.5px] text-white" aria-hidden="true">✓</span>
                       <div>
                         <p class="text-[11px] font-medium leading-snug text-ink">
-1. Alert triage starts in private Slack threads rather than the monitoring console.
+                          1. Alert triage starts in private Slack threads rather than the monitoring console.
                         </p>
                         <p class="mt-0.5 font-toolkitMono text-[9.5px] text-muted">7 of 10 participants</p>
                       </div>
@@ -529,7 +530,7 @@
                       <span class="mt-0.5 inline-flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded bg-ink text-[8.5px] text-white" aria-hidden="true">✓</span>
                       <div>
                         <p class="text-[11px] leading-snug text-ink">
-2. Engineers distrust shared wiki runbooks and maintain private notes instead.
+                          2. Engineers distrust shared wiki runbooks and maintain private notes instead.
                         </p>
                         <p class="mt-0.5 font-toolkitMono text-[9.5px] text-muted">6 of 10 participants</p>
                       </div>
@@ -894,12 +895,12 @@
 
           <details class="q" name="faq">
             <summary>How do I send feedback during beta?</summary>
-            <p>Reply directly to your beta invite email or use the in-app feedback link, and your notes go straight to the&nbsp;maker.</p>
+            <p>Reply directly to your beta invite email or use the in-app feedback link, and your notes come straight to us.</p>
           </details>
 
           <details class="q" name="faq">
             <summary>What happens after the first 50 seats?</summary>
-            <p>Beta seats remain free for life, and later cohorts will move to a simple one-time macOS&nbsp;license.</p>
+            <p>Beta seats stay free for life, and later cohorts will use a simple one-time macOS&nbsp;license.</p>
           </details>
         </div>
       </div>
@@ -922,6 +923,7 @@
             <span class="pointer-events-none absolute -top-2.5 left-5 bg-white px-2 font-mono text-[10px] font-medium uppercase tracking-[0.09em] text-forest">
               First 50 beta seats free
             </span>
+            <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;" aria-hidden="true">
             <label for="footer-email-input" class="sr-only">Email address</label>
             <input id="footer-email-input" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com" class="min-w-0 flex-1 rounded-full bg-transparent px-4 py-2.5 min-[420px]:py-2 text-[15px] text-ink placeholder:text-muted">
             <button type="submit" class="btn-mullen shrink-0 min-h-[44px] rounded-full bg-forest hover:bg-forestHover px-5 py-2.5 text-[13.5px] font-semibold text-white cursor-pointer shadow-sm">
@@ -991,7 +993,7 @@
       window.addEventListener('resize', updateHeaderTheme, { passive: true });
       updateHeaderTheme();
 
-const WAITLIST_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzpSSsHUGU2DVr4lQg8M8H_bbfyOQzu4u4u37mh87XtUJ8EWUyvUtEox6X-yIeWbIFK/exec';
+      const WAITLIST_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzpSSsHUGU2DVr4lQg8M8H_bbfyOQzu4u4u37mh87XtUJ8EWUyvUtEox6X-yIeWbIFK/exec';
       const footerInput = document.getElementById('footer-email-input');
 
       document.querySelectorAll('.waitlist-form').forEach((form) => {
@@ -1005,6 +1007,9 @@ const WAITLIST_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzpSSsHUGU2DV
           e.preventDefault();
           const email = input.value.trim();
           if (!email) return;
+
+          const trap = form.querySelector('input[name="website"]');
+          if (trap && trap.value) return;
 
           if (button) {
             button.disabled = true;
